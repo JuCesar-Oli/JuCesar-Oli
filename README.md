@@ -38,10 +38,19 @@ automatizados: automação de navegador, APIs em Python e aplicações web em Re
 ![Jira](https://img.shields.io/badge/Jira%20Service%20Management-0052CC?logo=jira&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-### Projetos
+### Projeto em destaque: [Prumo](https://github.com/JuCesar-Oli/prumo-showcase)
+Assistente pessoal de desktop que junta **e-mails, agenda, tarefas, chamados, mensagens e vagas** num só lugar.
+Ele lê tudo por **APIs oficiais** (Gmail, Google Calendar, Jira), transforma pedidos em tarefas e explica **por que**
+cada uma é prioridade, com um motor de regras explicável.
+- **Integrações:** sincronização incremental com cursor e recuperação de falhas, e deduplicação do mesmo pedido vindo de fontes diferentes.
+- **Segurança:** Gmail somente leitura, credenciais no Cofre do Windows, OAuth com PKCE e mascaramento automático de segredos nos logs.
+- **Qualidade:** 264 testes automatizados.
+
+`FastAPI` · `SQLite/FTS5` · `React` · `TypeScript` · `Tailwind` · `Electron` · `pytest`
+
+### Outros projetos
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
-| **Rotina** *(código privado)* | Assistente diário para desktop: e-mail, agenda, tarefas e busca de vagas num só lugar, lidos por APIs oficiais (Gmail, Google Calendar, Jira), com IA para priorizar o dia e mais de 260 testes automatizados | FastAPI · SQLite · React · Electron |
 | [web-task-automation](https://github.com/JuCesar-Oli/web-task-automation) | Automação web agendada e determinística: agendador próprio, novas tentativas seguras, bot do Telegram, painel web e 128 testes | Node.js · Playwright · SQLite · Fastify |
 
 ### Idiomas
@@ -57,6 +66,7 @@ Português (nativo) · Inglês (leitura e escrita avançadas)
 **IT Support Analyst · APIs & Integrations** (Brazil, remote), with 7+ years in support and IT. Since 2022 I have supported
 a B2B e-commerce SaaS platform, troubleshooting integrations between marketplaces, ERPs and partners. I use Postman,
 cURL, Kibana, SQL and Jira Service Management, and I escalate to Engineering with root cause and full evidence.
+Featured project: **[Prumo](https://github.com/JuCesar-Oli/prumo-showcase)**, a desktop assistant that unifies e-mail, calendar, tasks and tickets through official APIs, with explainable prioritization and 264 tests.
 Looking for remote roles in technical support (L2/L3), integrations, junior development or dev/cloud internships.
 
 </details>
