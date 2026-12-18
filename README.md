@@ -49,6 +49,11 @@ Produto da **Hopper Software**, a minha empresa. Um sistema e um login atendem n
 
 `Next.js` · `React` · `TypeScript` · `PostgreSQL` · `Drizzle` · `Tailwind` · `PWA`
 
+<p>
+  <a href="https://github.com/JuCesar-Oli/hopper-os-showcase#telas"><img src="https://raw.githubusercontent.com/JuCesar-Oli/hopper-os-showcase/main/imagens/04-painel-inicio.png" alt="Hopper OS: painel do dia" width="49%"></a>
+  <a href="https://github.com/JuCesar-Oli/hopper-os-showcase#telas"><img src="https://raw.githubusercontent.com/JuCesar-Oli/hopper-os-showcase/main/imagens/06-crm-solar.png" alt="Hopper OS: CRM em kanban" width="49%"></a>
+</p>
+
 #### [Prumo](https://github.com/JuCesar-Oli/prumo-showcase): assistente pessoal para organizar o dia
 Assistente pessoal de desktop que junta **e-mails, agenda, tarefas, chamados, mensagens e vagas** num só lugar.
 Ele lê tudo por **APIs oficiais** (Gmail, Google Calendar, Jira), transforma pedidos em tarefas e explica **por que**
@@ -58,6 +63,13 @@ cada uma é prioridade, com um motor de regras explicável.
 - **Qualidade:** 264 testes automatizados.
 
 `FastAPI` · `SQLite/FTS5` · `React` · `TypeScript` · `Tailwind` · `Electron` · `pytest`
+
+<p>
+  <a href="https://github.com/JuCesar-Oli/prumo-showcase#telas"><img src="https://raw.githubusercontent.com/JuCesar-Oli/prumo-showcase/main/imagens/01-hoje.png" alt="Prumo: tela Hoje" width="49%"></a>
+  <a href="https://github.com/JuCesar-Oli/prumo-showcase#telas"><img src="https://raw.githubusercontent.com/JuCesar-Oli/prumo-showcase/main/imagens/04-vagas.png" alt="Prumo: vagas com nota de compatibilidade" width="49%"></a>
+</p>
+
+<sub>Telas com dados fictícios. Clique numa imagem para ver todas.</sub>
 
 ### Outros projetos
 | Projeto | O que faz | Tecnologias |
