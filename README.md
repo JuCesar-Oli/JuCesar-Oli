@@ -63,6 +63,7 @@ cada uma é prioridade, com um motor de regras explicável.
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
 | [web-task-automation](https://github.com/JuCesar-Oli/web-task-automation) | Automação web agendada e determinística: agendador próprio, novas tentativas seguras, bot do Telegram, painel web e 128 testes | Node.js · Playwright · SQLite · Fastify |
+| [enem-tri-simulator](https://github.com/JuCesar-Oli/enem-tri-simulator) | Simulados do ENEM com questões reais e nota pela TRI validada com notas oficiais. Integra uma API aberta com os microdados do INEP | JavaScript · Python · TRI |
 
 ### Idiomas
 Português (nativo) · Inglês (leitura e escrita avançadas)
