@@ -38,7 +38,18 @@ automatizados: automação de navegador, APIs em Python e aplicações web em Re
 ![Jira](https://img.shields.io/badge/Jira%20Service%20Management-0052CC?logo=jira&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-### Projeto em destaque: [Prumo](https://github.com/JuCesar-Oli/prumo-showcase)
+### Projetos em destaque
+
+#### [Hopper OS](https://github.com/JuCesar-Oli/hopper-os-showcase): plataforma de gestão multiempresa, em produção
+Produto da **Hopper Software**, a minha empresa. Um sistema e um login atendem negócios de tipos diferentes
+(alimentação, serviços com agendamento e energia solar), e cada empresa vê **somente os seus dados**.
+- **Módulos:** cardápio digital, pedidos, cozinha, caixa, estoque, agenda, CRM, ordens de serviço, financeiro e fiscal, ligáveis por empresa.
+- **Segurança e LGPD:** isolamento entre empresas conferido no servidor, teste automático que falha se alguma rota ficar sem proteção, e dados pessoais cifrados.
+- **Qualidade:** 230 testes automatizados e 45 roteiros ponta a ponta.
+
+`Next.js` · `React` · `TypeScript` · `PostgreSQL` · `Drizzle` · `Tailwind` · `PWA`
+
+#### [Prumo](https://github.com/JuCesar-Oli/prumo-showcase): assistente pessoal para organizar o dia
 Assistente pessoal de desktop que junta **e-mails, agenda, tarefas, chamados, mensagens e vagas** num só lugar.
 Ele lê tudo por **APIs oficiais** (Gmail, Google Calendar, Jira), transforma pedidos em tarefas e explica **por que**
 cada uma é prioridade, com um motor de regras explicável.
@@ -66,7 +77,7 @@ Português (nativo) · Inglês (leitura e escrita avançadas)
 **IT Support Analyst · APIs & Integrations** (Brazil, remote), with 7+ years in support and IT. Since 2022 I have supported
 a B2B e-commerce SaaS platform, troubleshooting integrations between marketplaces, ERPs and partners. I use Postman,
 cURL, Kibana, SQL and Jira Service Management, and I escalate to Engineering with root cause and full evidence.
-Featured project: **[Prumo](https://github.com/JuCesar-Oli/prumo-showcase)**, a desktop assistant that unifies e-mail, calendar, tasks and tickets through official APIs, with explainable prioritization and 264 tests.
+Featured projects: **[Hopper OS](https://github.com/JuCesar-Oli/hopper-os-showcase)**, a multi-tenant management platform in production built by my company, and **[Prumo](https://github.com/JuCesar-Oli/prumo-showcase)**, a desktop assistant that unifies e-mail, calendar, tasks and tickets through official APIs, with explainable prioritization and 264 tests.
 Looking for remote roles in technical support (L2/L3), integrations, junior development or dev/cloud internships.
 
 </details>
